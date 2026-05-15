@@ -1,0 +1,28 @@
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Executables
+traffic_system
+controller
+vehicle_detector
+pedestrian
+emergency
+logger
+monitor_opengl
+
+# Logs
+logs/*.txt
+!logs/.gitkeep
+
+# Debug files
+*.dSYM/
+*.core
+core
+
+# VS Code
+.vscode/
+
+# Backup files
+*~
